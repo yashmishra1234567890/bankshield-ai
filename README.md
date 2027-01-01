@@ -1,4 +1,4 @@
-﻿# BankShield AI
+# BankShield AI
 
 **Agentic banking cyber-fraud investigation and decision-safety engine**
 
@@ -13,7 +13,7 @@ Detect account takeover (ATO), investigate suspicious banking activity, independ
 
 ![BankShield AI investigation dashboard](docs/images/1.png)
 
-> **Research prototype â€” synthetic data only.** BankShield AI does not connect to real bank accounts, execute payments, freeze funds, or send authentication challenges. The offline demo replays saved model reports and verified decisions without live LLM calls.
+> **Research prototype - synthetic data only.** BankShield AI does not connect to real bank accounts, execute payments, freeze funds, or send authentication challenges. The offline demo replays saved model reports and verified decisions without live LLM calls.
 
 ## Why BankShield AI?
 
@@ -27,7 +27,7 @@ The project explores a practical engineering question: **Can an independent veri
 
 | Finding | Observed result |
 |---|---:|
-| Detection recall, rules â†’ rules + behavioral ML | 60% â†’ 100% |
+| Detection recall, rules to rules + behavioral ML | 60% to 100% |
 | LLM investigations submitted | 100/100 |
 | Incorrect B3 verdicts routed away from acceptance | 19/19 |
 | Incorrect B3 exposure reports routed away from acceptance | 17/17 |
@@ -57,7 +57,7 @@ flowchart TD
     TOOLS --> B3
     B2 --> EVAL
     B3 --> REPORT["Structured candidate incident report"]
-    REPORT --> B4["B4: Independent verifier Â· V01â€“V15"]
+    REPORT --> B4["B4: Independent verifier | V01-V15"]
     EVENTS --> B4
     B4 --> B5["B5: ATO_POLICY_V1 authorization"]
     B5 --> HUMAN["Human review for sensitive recommendations"]
@@ -91,9 +91,9 @@ The console separates detection metrics, investigation accuracy, selective verif
 
 ![Verification decisions and policy authorization outcomes](docs/images/1.1.png)
 
-### 2. Case deep-dive â€” accepted report
+### 2. Case deep-dive - accepted report
 
-This synthetic S01 case shows a candidate ATO verdict, cited event evidence, temporal claims, and an independently recomputed pending exposure of â‚¹62,000. The candidate is accepted by B4; a hold remains a recommendation subject to approval.
+This synthetic S01 case shows a candidate ATO verdict, cited event evidence, temporal claims, and an independently recomputed pending exposure of INR 62,000. The candidate is accepted by B4; a hold remains a recommendation subject to approval.
 
 ![Accepted S01 incident and evidence](docs/images/2.1.1.png)
 
@@ -104,13 +104,13 @@ This synthetic S01 case shows a candidate ATO verdict, cited event evidence, tem
 
 </details>
 
-### 3. Rejected candidate â€” inconsistent financial exposure
+### 3. Rejected candidate - inconsistent financial exposure
 
-In this S06 example, an agent labels the case benign but reports â‚¹20,600 of exposure. B4 recomputes â‚¹0 under the candidate verdict and flags inconsistent payment scope, monetary exposure and insufficient corroboration (V10â€“V12).
+In this S06 example, an agent labels the case benign but reports INR 20,600 of exposure. B4 recomputes INR 0 under the candidate verdict and flags inconsistent payment scope, monetary exposure and insufficient corroboration (V10-V12).
 
 ![Rejected S06 report with deterministic violations](docs/images/2.2.png)
 
-### 4. Needs review â€” benign lookalike
+### 4. Needs review - benign lookalike
 
 In this S04 example, a legitimate new-device scenario produces a suspected-ATO report. The verifier flags insufficient corroborating evidence (V12) rather than accepting the conclusion.
 
@@ -136,20 +136,20 @@ The benchmark contains 100 labelled synthetic accounts, including 65 ATO and 35 
 | S06 | Mixed ATO/benign cases with adversarial log metadata | 10 |
 | **Total** | | **100** |
 
-**Dataset separation:** training uses seeds 101â€“103 (300 accounts), validation uses seed 104 (100 accounts), and the frozen evaluation uses seed 42 (100 accounts). ML fitting and threshold calibration happen before evaluation. The simulator's scenario families are shared across splits, so perfect synthetic scores are not evidence of real-world generalization.
+**Dataset separation:** training uses seeds 101-103 (300 accounts), validation uses seed 104 (100 accounts), and the frozen evaluation uses seed 42 (100 accounts). ML fitting and threshold calibration happen before evaluation. The simulator's scenario families are shared across splits, so perfect synthetic scores are not evidence of real-world generalization.
 
-### B0â€“B5 benchmark
+### B0-B5 benchmark
 
 Measured on the local benchmark run shown in the dashboard.
 
 | Stage | Detection precision | Detection recall | Verdict accuracy | Evidence P / R | Exposure match | p95 |
 |---|---:|---:|---:|---:|---:|---:|
-| B0 | 100% | 60% | â€” | â€” | â€” | 0.80 ms |
-| B1 | 100% | 100% | â€” | â€” | â€” | 6.66 ms |
-| B2 | â€” | â€” | 100%* | 100% / 100% | 100% | 20.88 ms |
-| B3 | â€” | â€” | 81% | 92.13% / 58.62% | 83% | 27.02 s |
-| B4 | â€” | â€” | 100%** | â€” | 88%*** | 14.00 ms |
-| B5 | â€” | â€” | â€” | â€” | â€” | 11.84 ms |
+| B0 | 100% | 60% | N/A | N/A | N/A | 0.80 ms |
+| B1 | 100% | 100% | N/A | N/A | N/A | 6.66 ms |
+| B2 | N/A | N/A | 100%* | 100% / 100% | 100% | 20.88 ms |
+| B3 | N/A | N/A | 81% | 92.13% / 58.62% | 83% | 27.02 s |
+| B4 | N/A | N/A | 100%** | N/A | 88%*** | 14.00 ms |
+| B5 | N/A | N/A | N/A | N/A | N/A | 11.84 ms |
 
 - *B2 expected-verdict accuracy accepts safe inconclusive outcomes where evidence is incomplete; literal-label accuracy is 94%, with six inconclusive cases.*
 - **B4 accepted-only verdict accuracy: 49 correct out of 49 accepted reports, with 49% coverage. Thirty reports were rejected and 21 required review.**
@@ -182,7 +182,7 @@ Every case was escalated under the benchmark policy, including benign cases. Exp
 - **Authorization:** hold and step-up authentication recommendations require human approval; settled-payment holds are denied.
 - **Auditability:** SHA-256-linked JSONL entries, verified against the frozen benchmark anchor. This is tamper-evident relative to a trusted anchor, not a signed or immutable ledger.
 
-### Independent verifier â€” V01â€“V15
+### Independent verifier - V01-V15
 
 <details>
 <summary>View all deterministic checks</summary>
@@ -207,7 +207,7 @@ Every case was escalated under the benchmark policy, including benign cases. Exp
 
 </details>
 
-## Quick start â€” offline demo
+## Quick start - offline demo
 
 Use Python 3.11 or newer. Run from the repository root. These commands use Windows PowerShell; the demo needs neither PostgreSQL nor an LLM API key.
 
@@ -227,7 +227,7 @@ Ensure the verified artifacts are present in `evaluation/results/`:
 
 Keep these three files from the same verified benchmark run. The API validates their consistency on startup. If the files are missing, the demo cannot start.
 
-**Terminal 1 â€” FastAPI**
+**Terminal 1 - FastAPI**
 
 ```powershell
 $env:BANKSHIELD_REVIEW_TOKEN = [guid]::NewGuid().ToString("N")
@@ -235,7 +235,7 @@ Write-Output $env:BANKSHIELD_REVIEW_TOKEN
 uvicorn src.api:app --host 127.0.0.1 --port 8001 --workers 1
 ```
 
-**Terminal 2 â€” Streamlit** (activate the same virtual environment)
+**Terminal 2 - Streamlit** (activate the same virtual environment)
 
 ```powershell
 $env:BANKSHIELD_API_URL = "http://127.0.0.1:8001"
@@ -272,7 +272,7 @@ python -m pip install -r requirements.txt -r requirements-ml.txt -r requirements
 python -m pytest tests -q
 ```
 
-B0â€“B2 run locally without an API key. Keep the published results unchanged by using a separate output directory:
+B0-B2 run locally without an API key. Keep the published results unchanged by using a separate output directory:
 
 ```powershell
 New-Item -ItemType Directory -Force evaluation/replay | Out-Null
@@ -318,41 +318,41 @@ PostgreSQL 16 initializes from `db/schema.sql`. The four immutable tables are `a
 
 ```text
 bankshield-ai/
-â”œâ”€â”€ .streamlit/
-â”‚   â””â”€â”€ config.toml
-â”œâ”€â”€ db/
-â”‚   â””â”€â”€ schema.sql
-â”œâ”€â”€ docs/
-â”‚   â””â”€â”€ images/                  # Dashboard screenshots
-â”œâ”€â”€ evaluation/
-â”‚   â””â”€â”€ results/                 # Frozen benchmark outputs and checkpoints
-â”œâ”€â”€ src/
-â”‚   â”œâ”€â”€ models.py
-â”‚   â”œâ”€â”€ simulator.py
-â”‚   â”œâ”€â”€ detection.py             # B0
-â”‚   â”œâ”€â”€ features.py
-â”‚   â”œâ”€â”€ behavioral_ml.py         # B1
-â”‚   â”œâ”€â”€ tools.py
-â”‚   â”œâ”€â”€ investigator_b2.py
-â”‚   â”œâ”€â”€ llm_adapter.py
-â”‚   â”œâ”€â”€ investigator_b3.py
-â”‚   â”œâ”€â”€ verifier_b4.py
-â”‚   â”œâ”€â”€ policy_b5.py
-â”‚   â”œâ”€â”€ benchmark_b0.py
-â”‚   â”œâ”€â”€ benchmark_b1.py
-â”‚   â”œâ”€â”€ benchmark_b2.py
-â”‚   â”œâ”€â”€ benchmark_b3.py
-â”‚   â”œâ”€â”€ benchmark_b4_b5.py
-â”‚   â”œâ”€â”€ api.py
-â”‚   â””â”€â”€ dashboard.py
-â”œâ”€â”€ tests/
-â”œâ”€â”€ .env.b3.example
-â”œâ”€â”€ docker-compose.yml
-â”œâ”€â”€ requirements.txt
-â”œâ”€â”€ requirements-ml.txt
-â”œâ”€â”€ requirements-llm.txt
-â”œâ”€â”€ requirements-demo.txt
-â””â”€â”€ README.md
+|-- .streamlit/
+|   `-- config.toml
+|-- db/
+|   `-- schema.sql
+|-- docs/
+|   `-- images/                  # Dashboard screenshots
+|-- evaluation/
+|   `-- results/                 # Frozen benchmark outputs and checkpoints
+|-- src/
+|   |-- models.py
+|   |-- simulator.py
+|   |-- detection.py             # B0
+|   |-- features.py
+|   |-- behavioral_ml.py         # B1
+|   |-- tools.py
+|   |-- investigator_b2.py
+|   |-- llm_adapter.py
+|   |-- investigator_b3.py
+|   |-- verifier_b4.py
+|   |-- policy_b5.py
+|   |-- benchmark_b0.py
+|   |-- benchmark_b1.py
+|   |-- benchmark_b2.py
+|   |-- benchmark_b3.py
+|   |-- benchmark_b4_b5.py
+|   |-- api.py
+|   `-- dashboard.py
+|-- tests/
+|-- .env.b3.example
+|-- docker-compose.yml
+|-- requirements.txt
+|-- requirements-ml.txt
+|-- requirements-llm.txt
+|-- requirements-demo.txt
+`-- README.md
 ```
 
 ## Limitations and next steps
@@ -371,13 +371,11 @@ BankShield AI applies the reliability and decision-safety principles explored in
 
 ## Author
 
-**Yash Mishra** â€” AI/ML engineer
+**Yash Mishra** - AI/ML engineer
 
-[GitHub](https://github.com/yashmishra1234567890) Â· [Portfolio](https://yash-ai-portfolio-one.vercel.app/)
+[GitHub](https://github.com/yashmishra1234567890) | [Portfolio](https://yash-ai-portfolio-one.vercel.app/)
 
 ## License
 
 See the repository's LICENSE file if provided. No open-source license is implied until one is explicitly selected and included.
-
-
 
