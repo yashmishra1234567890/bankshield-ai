@@ -1,0 +1,3 @@
+google-genai>=1.60,<3
+python-dotenv>=1.0,<2
+# Optional alternate provider: pip install groq

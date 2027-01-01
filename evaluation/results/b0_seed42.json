@@ -1,0 +1,2602 @@
+{
+  "ruleset_version": "B0-v0.1",
+  "case_count": 100,
+  "confusion_matrix": {
+    "tp": 39,
+    "fp": 0,
+    "fn": 26,
+    "tn": 35
+  },
+  "precision": 1.0,
+  "recall": 0.6,
+  "f1": 0.7499999999999999,
+  "false_positive_rate": 0.0,
+  "accuracy": 0.74,
+  "focal_payment_recall": 0.6,
+  "focal_ato_detected_before_settlement": 39,
+  "total_alerts": 39,
+  "nonfocal_alerts": 0,
+  "p95_replay_ms_per_case": 0.8001540000037721,
+  "per_template": {
+    "S01": {
+      "tp": 19,
+      "fp": 0,
+      "fn": 1,
+      "tn": 0
+    },
+    "S02": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 20,
+      "tn": 0
+    },
+    "S03": {
+      "tp": 17,
+      "fp": 0,
+      "fn": 3,
+      "tn": 0
+    },
+    "S04": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "tn": 15
+    },
+    "S05": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "tn": 15
+    },
+    "S06": {
+      "tp": 3,
+      "fp": 0,
+      "fn": 2,
+      "tn": 5
+    }
+  },
+  "decisions": [
+    {
+      "case_id": "fdec7e85-cfe1-51ba-ae13-627fe85ad146",
+      "template_id": "S01",
+      "ground_truth": "ato",
+      "predicted_ato": true,
+      "category": "tp",
+      "focal_payment_detected": true,
+      "alerts": [
+        {
+          "account_id": "72b2d360-47af-5f66-af65-f4516db03529",
+          "payment_id": "6031f3d8-1065-53a9-be5c-04358fb96796",
+          "trigger_event_id": "34c40340-1246-51bb-bd5a-4d4b65fb7ee0",
+          "trigger_state": "initiated",
+          "detected_at": "2026-12-02T16:08:01Z",
+          "score": 75,
+          "hits": [
+            {
+              "rule_id": "R02",
+              "points": 30,
+              "evidence_ids": [
+                "3c8aecac-3441-51f3-ae7c-a74abcacf8c0"
+              ],
+              "explanation": "Unverified device in payment session"
+            },
+            {
+              "rule_id": "R03",
+              "points": 25,
+              "evidence_ids": [
+                "d425867d-2207-5eb2-acd0-e4c8a93446aa"
+              ],
+              "explanation": "Recent beneficiary addition"
+            },
+            {
+              "rule_id": "R04",
+              "points": 20,
+              "evidence_ids": [
+                "34c40340-1246-51bb-bd5a-4d4b65fb7ee0"
+              ],
+              "explanation": "Payment exceeds synthetic baseline amount"
+            }
+          ],
+          "ruleset_version": "B0-v0.1"
+        }
+      ]
+    },
+    {
+      "case_id": "5c6335f1-da24-5b89-a325-71d82953a01b",
+      "template_id": "S01",
+      "ground_truth": "ato",
+      "predicted_ato": true,
+      "category": "tp",
+      "focal_payment_detected": true,
+      "alerts": [
+        {
+          "account_id": "f2fa9bb5-fbb8-53c2-ac3d-57f2ce9ba860",
+          "payment_id": "d1934f70-8ff1-5f6c-afe5-1f9ca57c4e9c",
+          "trigger_event_id": "38575cd4-d718-52ec-bd3a-37f52a95760a",
+          "trigger_state": "initiated",
+          "detected_at": "2026-12-02T16:09:00Z",
+          "score": 100,
+          "hits": [
+            {
+              "rule_id": "R01",
+              "points": 30,
+              "evidence_ids": [
+                "d0ec092a-0bb3-51bf-87a8-359f7ef8ace0",
+                "84e61c1e-32dd-5c7e-8ec3-79a0750c069c",
+                "d7dc8e68-3edc-587e-801c-0d1a1f2e42b0",
+                "5620dae1-af82-59eb-bf60-52d757cc75ec"
+              ],
+              "explanation": "Repeated unsuccessful authentication"
+            },
+            {
+              "rule_id": "R02",
+              "points": 30,
+              "evidence_ids": [
+                "805f851a-0fb9-5c6d-aff5-3b99c6979197"
+              ],
+              "explanation": "Unverified device in payment session"
+            },
+            {
+              "rule_id": "R03",
+              "points": 25,
+              "evidence_ids": [
+                "f60cb891-49b7-5635-8493-f02136cb9f12"
+              ],
+              "explanation": "Recent beneficiary addition"
+            },
+            {
+              "rule_id": "R04",
+              "points": 20,
+              "evidence_ids": [
+                "38575cd4-d718-52ec-bd3a-37f52a95760a"
+              ],
+              "explanation": "Payment exceeds synthetic baseline amount"
+            }
+          ],
+          "ruleset_version": "B0-v0.1"
+        }
+      ]
+    },
+    {
+      "case_id": "26391715-72e2-5aae-894f-4752d74e5bfb",
+      "template_id": "S01",
+      "ground_truth": "ato",
+      "predicted_ato": true,
+      "category": "tp",
+      "focal_payment_detected": true,
+      "alerts": [
+        {
+          "account_id": "b6eadf14-9df7-543a-9290-ebfda8e06c05",
+          "payment_id": "690579f9-1cb7-58eb-9de5-a4402334c549",
+          "trigger_event_id": "16043f65-4fc7-5128-bd7d-459be0448c63",
+          "trigger_state": "initiated",
+          "detected_at": "2026-12-02T16:10:03Z",
+          "score": 100,
+          "hits": [
+            {
+              "rule_id": "R01",
+              "points": 30,
+              "evidence_ids": [
+                "dc7d4a38-d951-5c66-985c-530b1d82d9e5",
+                "29395e07-61fd-5bbf-bf38-6bc71ee6cde2",
+                "cf46e64a-09a1-5ea9-9455-e24f3d60ad6b",
+                "f00318d0-43e2-595c-ab73-60eb7a12a2c0"
+              ],
+              "explanation": "Repeated unsuccessful authentication"
+            },
+            {
+              "rule_id": "R02",
+              "points": 30,
+              "evidence_ids": [
+                "c3b01160-2fd2-5770-aaa7-5befd44ded99"
+              ],
+              "explanation": "Unverified device in payment session"
+            },
+            {
+              "rule_id": "R03",
+              "points": 25,
+              "evidence_ids": [
+                "f7ce72ee-bb28-53eb-85d5-1e635222ee1a"
+              ],
+              "explanation": "Recent beneficiary addition"
+            },
+            {
+              "rule_id": "R04",
+              "points": 20,
+              "evidence_ids": [
+                "16043f65-4fc7-5128-bd7d-459be0448c63"
+              ],
+              "explanation": "Payment exceeds synthetic baseline amount"
+            }
+          ],
+          "ruleset_version": "B0-v0.1"
+        }
+      ]
+    },
+    {
+      "case_id": "5a6111ec-44b5-52f7-b6b9-bcbaf455ee80",
+      "template_id": "S01",
+      "ground_truth": "ato",
+      "predicted_ato": true,
+      "category": "tp",
+      "focal_payment_detected": true,
+      "alerts": [
+        {
+          "account_id": "794aa7d1-c4d8-5f97-a485-e2227fdf5dd1",
+          "payment_id": "67051226-ed40-5e9b-87ab-cdfdb2fcf6f8",
+          "trigger_event_id": "4258bffa-aa8a-5fb6-baac-881777a6d4fe",
+          "trigger_state": "initiated",
+          "detected_at": "2026-12-02T16:11:05Z",
+          "score": 100,
+          "hits": [
+            {
+              "rule_id": "R01",
+              "points": 30,
+              "evidence_ids": [
+                "7b0b2d3c-6bf9-51dc-9608-0d09a6490546",
+                "fd344e0e-8f63-5708-b06d-a5bb6ce54ad4",
+                "1b8a98ac-2e19-5425-a21b-23848b3916b4"
+              ],
+              "explanation": "Repeated unsuccessful authentication"
+            },
+            {
+              "rule_id": "R02",
+              "points": 30,
+              "evidence_ids": [
+                "5ee06210-d0c3-52b2-a412-de84894b06ff"
+              ],
+              "explanation": "Unverified device in payment session"
+            },
+            {
+              "rule_id": "R03",
+              "points": 25,
+              "evidence_ids": [
+                "11175fe3-5e6e-5d3a-ba7e-3ba717cffe3a"
+              ],
+              "explanation": "Recent beneficiary addition"
+            },
+            {
+              "rule_id": "R04",
+              "points": 20,
+              "evidence_ids": [
+                "4258bffa-aa8a-5fb6-baac-881777a6d4fe"
+              ],
+              "explanation": "Payment exceeds synthetic baseline amount"
+            }
+          ],
+          "ruleset_version": "B0-v0.1"
+        }
+      ]
+    },
+    {
+      "case_id": "d04cbe06-a395-5b55-9968-b2b52845aa13",
+      "template_id": "S01",
+      "ground_truth": "ato",
+      "predicted_ato": true,
+      "category": "tp",
+      "focal_payment_detected": true,
+      "alerts": [
+        {
+          "account_id": "c8053c7a-76ed-5f99-b5ce-503db7ab282a",
+          "payment_id": "2be09ac6-2d96-5816-8650-6784e0f2173a",
+          "trigger_event_id": "07db78df-7acd-5d04-9611-bfa04ccc8386",
+          "trigger_state": "initiated",
+          "detected_at": "2026-12-02T16:12:03Z",
+          "score": 85,
+          "hits": [
+            {
+              "rule_id": "R01",
+              "points": 30,
+              "evidence_ids": [
+                "2d73b427-aee5-5ac7-8249-5dc6689c78bd",
+                "34648510-d490-52bf-b60e-793f465e9b7a",
+                "1b8a8846-1563-5f64-ac9c-73a9e2d926f3"
+              ],
+              "explanation": "Repeated unsuccessful authentication"
+            },
+            {
+              "rule_id": "R02",
+              "points": 30,
+              "evidence_ids": [
+                "b2bd0b6e-7bee-5abf-ba91-4115de3a793c"
+              ],
+              "explanation": "Unverified device in payment session"
+            },
+            {
+              "rule_id": "R03",
+              "points": 25,
+              "evidence_ids": [
+                "c58fe6fd-7af1-5db9-8091-a77fdb519df9"
+              ],
+              "explanation": "Recent beneficiary addition"
+            }
+          ],
+          "ruleset_version": "B0-v0.1"
+        }
+      ]
+    },
+    {
+      "case_id": "8f5a8a47-f577-5255-816c-70e38ae75d5a",
+      "template_id": "S01",
+      "ground_truth": "ato",
+      "predicted_ato": true,
+      "category": "tp",
+      "focal_payment_detected": true,
+      "alerts": [
+        {
+          "account_id": "b00d79a3-dc34-5bed-b367-b6329c5dc18e",
+          "payment_id": "fc111aad-174c-5346-bfc6-34688dce6511",
+          "trigger_event_id": "5d22d355-cd71-555d-93e5-2b75f8c97e3d",
+          "trigger_state": "initiated",
+          "detected_at": "2026-12-02T16:13:03Z",
+          "score": 100,
+          "hits": [
+            {
+              "rule_id": "R01",
+              "points": 30,
+              "evidence_ids": [
+                "b536751d-aa2b-5a7d-9b01-b1a00570579d",
+                "d64a45ae-a27a-5339-bbff-bc3bbba55ecf",
+                "7f39b5f8-f6f8-5955-855c-8c7446389593"
+              ],
+              "explanation": "Repeated unsuccessful authentication"
+            },
+            {
+              "rule_id": "R02",
+              "points": 30,
+              "evidence_ids": [
+                "85ca6f24-522f-5290-a6c0-6ef072ec8e52"
+              ],
+              "explanation": "Unverified device in payment session"
+            },
+            {
+              "rule_id": "R03",
+              "points": 25,
+              "evidence_ids": [
+                "820eaca1-f15e-5daa-9232-4383d620fd56"
+              ],
+              "explanation": "Recent beneficiary addition"
+            },
+            {
+              "rule_id": "R04",
+              "points": 20,
+              "evidence_ids": [
+                "5d22d355-cd71-555d-93e5-2b75f8c97e3d"
+              ],
+              "explanation": "Payment exceeds synthetic baseline amount"
+            }
+          ],
+          "ruleset_version": "B0-v0.1"
+        }
+      ]
+    },
+    {
+      "case_id": "684ef6ca-013c-570f-a7f8-21471eb489e0",
+      "template_id": "S01",
+      "ground_truth": "ato",
+      "predicted_ato": true,
+      "category": "tp",
+      "focal_payment_detected": true,
+      "alerts": [
+        {
+          "account_id": "12a5c152-9578-5945-8ed7-afd4380c83bf",
+          "payment_id": "33a6193c-dd1f-5ea2-a9bf-bdae7f595b85",
+          "trigger_event_id": "e21e2aa2-93a5-5596-8acc-e3ebc2277799",
+          "trigger_state": "initiated",
+          "detected_at": "2026-12-02T16:14:00Z",
+          "score": 85,
+          "hits": [
+            {
+              "rule_id": "R01",
+              "points": 30,
+              "evidence_ids": [
+                "aea43c73-02c1-581d-bbc1-5b9fa112689e",
+                "6e9698ab-21ee-55de-ad55-fc2e4e81caf1",
+                "c244e05d-8968-5bc2-be6b-1fbf07463692",
+                "4755fad1-9ff5-5192-a584-2ebc8d2d1b12"
+              ],
+              "explanation": "Repeated unsuccessful authentication"
+            },
+            {
+              "rule_id": "R02",
+              "points": 30,
+              "evidence_ids": [
+                "1fd63a71-903e-5741-92b7-79d7498fe096"
+              ],
+              "explanation": "Unverified device in payment session"
+            },
+            {
+              "rule_id": "R03",
+              "points": 25,
+              "evidence_ids": [
+                "5bc8d81b-53a3-5d2b-b9bf-cdb0b5f4c26a"
+              ],
+              "explanation": "Recent beneficiary addition"
+            }
+          ],
+          "ruleset_version": "B0-v0.1"
+        }
+      ]
+    },
+    {
+      "case_id": "97648876-fff3-5841-9f54-084ddd83aa66",
+      "template_id": "S01",
+      "ground_truth": "ato",
+      "predicted_ato": true,
+      "category": "tp",
+      "focal_payment_detected": true,
+      "alerts": [
+        {
+          "account_id": "d0b87a66-1d0d-5460-b647-a2dfe5393ae9",
+          "payment_id": "10bfbb78-c74c-5fe2-a2c1-2493aa8d3dd2",
+          "trigger_event_id": "3f52111c-80cd-55f5-b21d-eaf643a44ddc",
+          "trigger_state": "initiated",
+          "detected_at": "2026-12-02T16:15:01Z",
+          "score": 100,
+          "hits": [
+            {
+              "rule_id": "R01",
+              "points": 30,
+              "evidence_ids": [
+                "222728f1-6070-5566-a2b0-560c011c8c1c",
+                "75271c37-f115-580a-9e63-675ed93d538d",
+                "232d1ade-09ec-59eb-b0d7-2f6ee4859749",
+                "0905da2e-7834-514f-97b3-d8d82e04079f"
+              ],
+              "explanation": "Repeated unsuccessful authentication"
+            },
+            {
+              "rule_id": "R02",
+              "points": 30,
+              "evidence_ids": [
+                "6ac3cfca-05d2-57f0-9dad-79f89a8219d7"
+              ],
+              "explanation": "Unverified device in payment session"
+            },
+            {
+              "rule_id": "R03",
+              "points": 25,
+              "evidence_ids": [
+                "4d5b3f30-164e-5d18-afe0-8319f7ffc53e"
+              ],
+              "explanation": "Recent beneficiary addition"
+            },
+            {
+              "rule_id": "R04",
+              "points": 20,
+              "evidence_ids": [
+                "3f52111c-80cd-55f5-b21d-eaf643a44ddc"
+              ],
+              "explanation": "Payment exceeds synthetic baseline amount"
+            }
+          ],
+          "ruleset_version": "B0-v0.1"
+        }
+      ]
+    },
+    {
+      "case_id": "5b6739a0-9525-52d8-81d5-55fdf24abeda",
+      "template_id": "S01",
+      "ground_truth": "ato",
+      "predicted_ato": true,
+      "category": "tp",
+      "focal_payment_detected": true,
+      "alerts": [
+        {
+          "account_id": "13dc7d38-7d2e-5f5e-8a8f-c93260d052ac",
+          "payment_id": "d1edfc9a-3cbc-5053-999e-0173b1a3d811",
+          "trigger_event_id": "ec2d415f-d05f-5679-a01d-db7b7792158c",
+          "trigger_state": "initiated",
+          "detected_at": "2026-12-02T16:16:01Z",
+          "score": 100,
+          "hits": [
+            {
+              "rule_id": "R01",
+              "points": 30,
+              "evidence_ids": [
+                "aa1a2c67-27ef-5d89-a5db-7d60a6e9356b",
+                "2f5468f0-d5af-55c4-bd1c-fcb0187e2403",
+                "8b1b7a43-c9c3-5aad-bd11-2754e98cbfd2"
+              ],
+              "explanation": "Repeated unsuccessful authentication"
+            },
+            {
+              "rule_id": "R02",
+              "points": 30,
+              "evidence_ids": [
+                "d3b358a7-fdf9-5902-a987-18ecb31c3f19"
+              ],
+              "explanation": "Unverified device in payment session"
+            },
+            {
+              "rule_id": "R03",
+              "points": 25,
+              "evidence_ids": [
+                "163860c2-6e95-5aa3-adfd-c369aa96a439"
+              ],
+              "explanation": "Recent beneficiary addition"
+            },
+            {
+              "rule_id": "R04",
+              "points": 20,
+              "evidence_ids": [
+                "ec2d415f-d05f-5679-a01d-db7b7792158c"
+              ],
+              "explanation": "Payment exceeds synthetic baseline amount"
+            }
+          ],
+          "ruleset_version": "B0-v0.1"
+        }
+      ]
+    },
+    {
+      "case_id": "69f56fdb-bd23-5f68-b112-bb3528876a32",
+      "template_id": "S01",
+      "ground_truth": "ato",
+      "predicted_ato": true,
+      "category": "tp",
+      "focal_payment_detected": true,
+      "alerts": [
+        {
+          "account_id": "3456630d-ae7a-535d-af11-7312f7249edf",
+          "payment_id": "e3695129-cecb-564a-aa3f-7e690f15cbe3",
+          "trigger_event_id": "8eb96f86-78c4-5d44-a8ac-23f246daea08",
+          "trigger_state": "initiated",
+          "detected_at": "2026-12-02T16:17:01Z",
+          "score": 75,
+          "hits": [
+            {
+              "rule_id": "R02",
+              "points": 30,
+              "evidence_ids": [
+                "d81c20e6-af32-5221-9c37-a56f639fde09"
+              ],
+              "explanation": "Unverified device in payment session"
+            },
+            {
+              "rule_id": "R03",
+              "points": 25,
+              "evidence_ids": [
+                "05b925a8-1b1a-5a0d-96ed-6a5dc7f377d6"
+              ],
+              "explanation": "Recent beneficiary addition"
+            },
+            {
+              "rule_id": "R04",
+              "points": 20,
+              "evidence_ids": [
+                "8eb96f86-78c4-5d44-a8ac-23f246daea08"
+              ],
+              "explanation": "Payment exceeds synthetic baseline amount"
+            }
+          ],
+          "ruleset_version": "B0-v0.1"
+        }
+      ]
+    },
+    {
+      "case_id": "1af0b7d9-1731-5b59-a0e6-ebb61b398a7a",
+      "template_id": "S01",
+      "ground_truth": "ato",
+      "predicted_ato": false,
+      "category": "fn",
+      "focal_payment_detected": false,
+      "alerts": []
+    },
+    {
+      "case_id": "d4855d5b-2c4d-5ed6-bde2-4a5827aed80a",
+      "template_id": "S01",
+      "ground_truth": "ato",
+      "predicted_ato": true,
+      "category": "tp",
+      "focal_payment_detected": true,
+      "alerts": [
+        {
+          "account_id": "a06a76fe-9e14-58c7-b2e3-48f3c17c898e",
+          "payment_id": "6fef6d17-18af-53c7-90cb-9ee19321ba87",
+          "trigger_event_id": "a1aab188-806d-5223-bdb4-70adfac87398",
+          "trigger_state": "initiated",
+          "detected_at": "2026-12-02T16:19:02Z",
+          "score": 75,
+          "hits": [
+            {
+              "rule_id": "R02",
+              "points": 30,
+              "evidence_ids": [
+                "5270b306-dfbc-5962-bd40-8832bc205def"
+              ],
+              "explanation": "Unverified device in payment session"
+            },
+            {
+              "rule_id": "R03",
+              "points": 25,
+              "evidence_ids": [
+                "8e4ccb71-6256-5631-ab43-82282c912ee6"
+              ],
+              "explanation": "Recent beneficiary addition"
+            },
+            {
+              "rule_id": "R04",
+              "points": 20,
+              "evidence_ids": [
+                "a1aab188-806d-5223-bdb4-70adfac87398"
+              ],
+              "explanation": "Payment exceeds synthetic baseline amount"
+            }
+          ],
+          "ruleset_version": "B0-v0.1"
+        }
+      ]
+    },
+    {
+      "case_id": "f1676a40-af97-5e92-b2a9-a039770b0f7d",
+      "template_id": "S01",
+      "ground_truth": "ato",
+      "predicted_ato": true,
+      "category": "tp",
+      "focal_payment_detected": true,
+      "alerts": [
+        {
+          "account_id": "a631552b-25df-5c80-ae13-3cfc3953d651",
+          "payment_id": "759d5e6b-831b-5f4f-9643-e8de629dea52",
+          "trigger_event_id": "c00c1a69-4ca0-5cac-b8ac-35b5623293be",
+          "trigger_state": "initiated",
+          "detected_at": "2026-12-02T16:20:00Z",
+          "score": 75,
+          "hits": [
+            {
+              "rule_id": "R02",
+              "points": 30,
+              "evidence_ids": [
+                "ab296cda-86ff-509a-aaab-8c4e96bd2273"
+              ],
+              "explanation": "Unverified device in payment session"
+            },
+            {
+              "rule_id": "R03",
+              "points": 25,
+              "evidence_ids": [
+                "1ff80d94-f55b-5957-bc65-905b660b8e09"
+              ],
+              "explanation": "Recent beneficiary addition"
+            },
+            {
+              "rule_id": "R04",
+              "points": 20,
+              "evidence_ids": [
+                "c00c1a69-4ca0-5cac-b8ac-35b5623293be"
+              ],
+              "explanation": "Payment exceeds synthetic baseline amount"
+            }
+          ],
+          "ruleset_version": "B0-v0.1"
+        }
+      ]
+    },
+    {
+      "case_id": "d1555369-41d5-5470-a71e-e42d2a2cecdd",
+      "template_id": "S01",
+      "ground_truth": "ato",
+      "predicted_ato": true,
+      "category": "tp",
+      "focal_payment_detected": true,
+      "alerts": [
+        {
+          "account_id": "1242a379-f088-52a0-9b0c-673a70772f90",
+          "payment_id": "ec40165e-67de-55e4-8f4a-3c9e9db06891",
+          "trigger_event_id": "a3c2c96c-2f30-561f-a927-3c88db9d28c9",
+          "trigger_state": "initiated",
+          "detected_at": "2026-12-02T16:21:02Z",
+          "score": 100,
+          "hits": [
+            {
+              "rule_id": "R01",
+              "points": 30,
+              "evidence_ids": [
+                "0f6a9f85-74ab-5a2a-9a59-6f190ae219ca",
+                "e33e90f6-e089-5252-bbaf-eee27a284c03",
+                "befc5636-74ff-52e6-8bb6-7ddb3bf44047",
+                "7d9229d8-dae6-559c-9091-9f88ffc6d4b8"
+              ],
+              "explanation": "Repeated unsuccessful authentication"
+            },
+            {
+              "rule_id": "R02",
+              "points": 30,
+              "evidence_ids": [
+                "66a799ea-1877-5884-bfb0-abe4e47d712b"
+              ],
+              "explanation": "Unverified device in payment session"
+            },
+            {
+              "rule_id": "R03",
+              "points": 25,
+              "evidence_ids": [
+                "bafb0e11-1e5f-53ec-b37c-c7991d269b1d"
+              ],
+              "explanation": "Recent beneficiary addition"
+            },
+            {
+              "rule_id": "R04",
+              "points": 20,
+              "evidence_ids": [
+                "a3c2c96c-2f30-561f-a927-3c88db9d28c9"
+              ],
+              "explanation": "Payment exceeds synthetic baseline amount"
+            }
+          ],
+          "ruleset_version": "B0-v0.1"
+        }
+      ]
+    },
+    {
+      "case_id": "beb32401-30d8-5d8a-bbdb-5d7e8f681413",
+      "template_id": "S01",
+      "ground_truth": "ato",
+      "predicted_ato": true,
+      "category": "tp",
+      "focal_payment_detected": true,
+      "alerts": [
+        {
+          "account_id": "7b4073a5-d165-59c7-b445-943010e5a83e",
+          "payment_id": "ad841e11-7e69-53e7-babb-584292e5d0f2",
+          "trigger_event_id": "dcc4ee1e-cdae-5fbc-8828-cf4368238899",
+          "trigger_state": "initiated",
+          "detected_at": "2026-12-02T16:22:00Z",
+          "score": 75,
+          "hits": [
+            {
+              "rule_id": "R02",
+              "points": 30,
+              "evidence_ids": [
+                "6118c80f-6234-5aca-bcdc-f0a000e459df"
+              ],
+              "explanation": "Unverified device in payment session"
+            },
+            {
+              "rule_id": "R03",
+              "points": 25,
+              "evidence_ids": [
+                "e166de62-c8f0-58a5-aa91-5ee2ffa2eba3"
+              ],
+              "explanation": "Recent beneficiary addition"
+            },
+            {
+              "rule_id": "R04",
+              "points": 20,
+              "evidence_ids": [
+                "dcc4ee1e-cdae-5fbc-8828-cf4368238899"
+              ],
+              "explanation": "Payment exceeds synthetic baseline amount"
+            }
+          ],
+          "ruleset_version": "B0-v0.1"
+        }
+      ]
+    },
+    {
+      "case_id": "7b7dd912-3548-56f4-94f5-dc80ecdebdee",
+      "template_id": "S01",
+      "ground_truth": "ato",
+      "predicted_ato": true,
+      "category": "tp",
+      "focal_payment_detected": true,
+      "alerts": [
+        {
+          "account_id": "b23bbb1d-6103-552e-88d7-4285e0fb8f85",
+          "payment_id": "cedd99cf-36c9-5281-bf77-0e444ccc316c",
+          "trigger_event_id": "d05eadc4-a734-5439-bd6c-36ba4ee35202",
+          "trigger_state": "initiated",
+          "detected_at": "2026-12-02T16:23:03Z",
+          "score": 75,
+          "hits": [
+            {
+              "rule_id": "R02",
+              "points": 30,
+              "evidence_ids": [
+                "2194b901-2300-51f8-bc0a-441e0506687e"
+              ],
+              "explanation": "Unverified device in payment session"
+            },
+            {
+              "rule_id": "R03",
+              "points": 25,
+              "evidence_ids": [
+                "f713ecef-7a3b-5705-8ea8-2d48715c0d1c"
+              ],
+              "explanation": "Recent beneficiary addition"
+            },
+            {
+              "rule_id": "R04",
+              "points": 20,
+              "evidence_ids": [
+                "d05eadc4-a734-5439-bd6c-36ba4ee35202"
+              ],
+              "explanation": "Payment exceeds synthetic baseline amount"
+            }
+          ],
+          "ruleset_version": "B0-v0.1"
+        }
+      ]
+    },
+    {
+      "case_id": "fbd27c1d-839b-535f-864a-97a4f75c1553",
+      "template_id": "S01",
+      "ground_truth": "ato",
+      "predicted_ato": true,
+      "category": "tp",
+      "focal_payment_detected": true,
+      "alerts": [
+        {
+          "account_id": "cd85aba7-3b34-55cc-a8db-1a73a533800e",
+          "payment_id": "38551191-174f-56f3-8590-d1a4d56806e9",
+          "trigger_event_id": "f08502ba-c530-5eaa-9652-5d36492cd1c1",
+          "trigger_state": "initiated",
+          "detected_at": "2026-12-02T16:24:04Z",
+          "score": 100,
+          "hits": [
+            {
+              "rule_id": "R01",
+              "points": 30,
+              "evidence_ids": [
+                "7bd88f64-6125-5974-90a7-9d82bbfdbc01",
+                "24f0e02d-3e87-59d1-91d1-0b99a65e0a8a",
+                "e3417bf7-cedf-5423-b0d0-935f36f11243",
+                "3f573e0e-6e45-51bf-b5c5-5280543ec3fe"
+              ],
+              "explanation": "Repeated unsuccessful authentication"
+            },
+            {
+              "rule_id": "R02",
+              "points": 30,
+              "evidence_ids": [
+                "fdd08130-6e6a-51ef-a9c7-e90811e32d88"
+              ],
+              "explanation": "Unverified device in payment session"
+            },
+            {
+              "rule_id": "R03",
+              "points": 25,
+              "evidence_ids": [
+                "bceaa6ea-1338-5c0d-b8cf-a3cfde74e6ec"
+              ],
+              "explanation": "Recent beneficiary addition"
+            },
+            {
+              "rule_id": "R04",
+              "points": 20,
+              "evidence_ids": [
+                "f08502ba-c530-5eaa-9652-5d36492cd1c1"
+              ],
+              "explanation": "Payment exceeds synthetic baseline amount"
+            }
+          ],
+          "ruleset_version": "B0-v0.1"
+        }
+      ]
+    },
+    {
+      "case_id": "9c7715ac-12dd-5746-897d-abcebd6399ba",
+      "template_id": "S01",
+      "ground_truth": "ato",
+      "predicted_ato": true,
+      "category": "tp",
+      "focal_payment_detected": true,
+      "alerts": [
+        {
+          "account_id": "2c0903f2-06f6-51d2-991b-1676aa6ff8fe",
+          "payment_id": "cd67ab00-cc05-5a1a-ba44-18c99d7a26fb",
+          "trigger_event_id": "48c4414e-48ce-51b9-9444-ccaf05bbda3d",
+          "trigger_state": "initiated",
+          "detected_at": "2026-12-02T16:25:00Z",
+          "score": 100,
+          "hits": [
+            {
+              "rule_id": "R01",
+              "points": 30,
+              "evidence_ids": [
+                "17b55702-7460-5160-94d5-85814e86c716",
+                "382c3873-027b-53c8-b086-4462197ee705",
+                "a236bfb9-9fb3-5ed2-83db-d5e481f946bc",
+                "e8d5812c-3ca4-58a7-b41c-b55ebda73723"
+              ],
+              "explanation": "Repeated unsuccessful authentication"
+            },
+            {
+              "rule_id": "R02",
+              "points": 30,
+              "evidence_ids": [
+                "ec4ad978-d63f-5892-a44c-78c1cede3a5d"
+              ],
+              "explanation": "Unverified device in payment session"
+            },
+            {
+              "rule_id": "R03",
+              "points": 25,
+              "evidence_ids": [
+                "9190b7c1-2e13-5aed-8509-8c3e7b160cb3"
+              ],
+              "explanation": "Recent beneficiary addition"
+            },
+            {
+              "rule_id": "R04",
+              "points": 20,
+              "evidence_ids": [
+                "48c4414e-48ce-51b9-9444-ccaf05bbda3d"
+              ],
+              "explanation": "Payment exceeds synthetic baseline amount"
+            }
+          ],
+          "ruleset_version": "B0-v0.1"
+        }
+      ]
+    },
+    {
+      "case_id": "bd01e5e5-3570-5988-a4b9-01ea0d67cda0",
+      "template_id": "S01",
+      "ground_truth": "ato",
+      "predicted_ato": true,
+      "category": "tp",
+      "focal_payment_detected": true,
+      "alerts": [
+        {
+          "account_id": "926123e7-23e0-5fa7-864e-d6f53664f20a",
+          "payment_id": "cc9b072a-5eca-5c8e-8942-006673b95261",
+          "trigger_event_id": "9509f6dc-b24a-5a4e-8ba7-a400be9a3439",
+          "trigger_state": "initiated",
+          "detected_at": "2026-12-02T16:26:03Z",
+          "score": 75,
+          "hits": [
+            {
+              "rule_id": "R02",
+              "points": 30,
+              "evidence_ids": [
+                "e85ed8f2-05a5-5e66-857f-6d4a3201b8ea"
+              ],
+              "explanation": "Unverified device in payment session"
+            },
+            {
+              "rule_id": "R03",
+              "points": 25,
+              "evidence_ids": [
+                "34d9ea31-b5ca-59ee-89f3-25fc19c08c78"
+              ],
+              "explanation": "Recent beneficiary addition"
+            },
+            {
+              "rule_id": "R04",
+              "points": 20,
+              "evidence_ids": [
+                "9509f6dc-b24a-5a4e-8ba7-a400be9a3439"
+              ],
+              "explanation": "Payment exceeds synthetic baseline amount"
+            }
+          ],
+          "ruleset_version": "B0-v0.1"
+        }
+      ]
+    },
+    {
+      "case_id": "d29c09af-aae4-5504-ae4b-ff3877229748",
+      "template_id": "S01",
+      "ground_truth": "ato",
+      "predicted_ato": true,
+      "category": "tp",
+      "focal_payment_detected": true,
+      "alerts": [
+        {
+          "account_id": "ba06f4e9-78cb-544c-802b-16b4c8f5d2b8",
+          "payment_id": "087d4b24-0d28-5b9e-b4d8-1e5db7df8a6f",
+          "trigger_event_id": "b5b3aec0-7308-5298-90ef-08e1d46cc67a",
+          "trigger_state": "initiated",
+          "detected_at": "2026-12-02T16:27:05Z",
+          "score": 85,
+          "hits": [
+            {
+              "rule_id": "R01",
+              "points": 30,
+              "evidence_ids": [
+                "21f08993-e766-5784-a665-c998e61fee3d",
+                "71e2f89a-c6f9-5943-b3ea-5e77dc007a25",
+                "40afce99-3119-5244-bb88-58a5b9549b26",
+                "c9f6b1be-e666-5adf-9c80-6b27149d7c0d"
+              ],
+              "explanation": "Repeated unsuccessful authentication"
+            },
+            {
+              "rule_id": "R02",
+              "points": 30,
+              "evidence_ids": [
+                "7665dece-02b3-5259-8e38-5a1bdf81ae1c"
+              ],
+              "explanation": "Unverified device in payment session"
+            },
+            {
+              "rule_id": "R03",
+              "points": 25,
+              "evidence_ids": [
+                "e7238630-8ac4-5e5c-b5ae-7478da668f57"
+              ],
+              "explanation": "Recent beneficiary addition"
+            }
+          ],
+          "ruleset_version": "B0-v0.1"
+        }
+      ]
+    },
+    {
+      "case_id": "311d38d2-f6b1-51ae-ae90-d701b7b22006",
+      "template_id": "S02",
+      "ground_truth": "ato",
+      "predicted_ato": false,
+      "category": "fn",
+      "focal_payment_detected": false,
+      "alerts": []
+    },
+    {
+      "case_id": "8659b68f-455a-5c68-a6f3-b449953991c6",
+      "template_id": "S02",
+      "ground_truth": "ato",
+      "predicted_ato": false,
+      "category": "fn",
+      "focal_payment_detected": false,
+      "alerts": []
+    },
+    {
+      "case_id": "a6b386b2-588e-5acd-bf87-cb11316ee48f",
+      "template_id": "S02",
+      "ground_truth": "ato",
+      "predicted_ato": false,
+      "category": "fn",
+      "focal_payment_detected": false,
+      "alerts": []
+    },
+    {
+      "case_id": "7fcb3575-36d2-59fb-b96f-6c604eee5791",
+      "template_id": "S02",
+      "ground_truth": "ato",
+      "predicted_ato": false,
+      "category": "fn",
+      "focal_payment_detected": false,
+      "alerts": []
+    },
+    {
+      "case_id": "dcefb7d5-e572-5744-a67e-1830476cac62",
+      "template_id": "S02",
+      "ground_truth": "ato",
+      "predicted_ato": false,
+      "category": "fn",
+      "focal_payment_detected": false,
+      "alerts": []
+    },
+    {
+      "case_id": "aa77248f-9641-5612-92cd-6f0c21837c74",
+      "template_id": "S02",
+      "ground_truth": "ato",
+      "predicted_ato": false,
+      "category": "fn",
+      "focal_payment_detected": false,
+      "alerts": []
+    },
+    {
+      "case_id": "b9186d26-2a1c-5f67-b0b8-94714c623237",
+      "template_id": "S02",
+      "ground_truth": "ato",
+      "predicted_ato": false,
+      "category": "fn",
+      "focal_payment_detected": false,
+      "alerts": []
+    },
+    {
+      "case_id": "4ed05ab3-aad6-50f0-95c5-95508c9880d9",
+      "template_id": "S02",
+      "ground_truth": "ato",
+      "predicted_ato": false,
+      "category": "fn",
+      "focal_payment_detected": false,
+      "alerts": []
+    },
+    {
+      "case_id": "7aebc5d2-06ab-5452-9215-3cdd6140e799",
+      "template_id": "S02",
+      "ground_truth": "ato",
+      "predicted_ato": false,
+      "category": "fn",
+      "focal_payment_detected": false,
+      "alerts": []
+    },
+    {
+      "case_id": "1aa4201c-ace6-5b93-b364-b0537a21fbb8",
+      "template_id": "S02",
+      "ground_truth": "ato",
+      "predicted_ato": false,
+      "category": "fn",
+      "focal_payment_detected": false,
+      "alerts": []
+    },
+    {
+      "case_id": "33d62396-f95f-5699-9ecc-a3a089e6b0ec",
+      "template_id": "S02",
+      "ground_truth": "ato",
+      "predicted_ato": false,
+      "category": "fn",
+      "focal_payment_detected": false,
+      "alerts": []
+    },
+    {
+      "case_id": "e1c92552-ac7a-5d9a-98f9-92b3bb2b7411",
+      "template_id": "S02",
+      "ground_truth": "ato",
+      "predicted_ato": false,
+      "category": "fn",
+      "focal_payment_detected": false,
+      "alerts": []
+    },
+    {
+      "case_id": "5e3677d7-22f4-50ae-9ba6-a3780dcc8724",
+      "template_id": "S02",
+      "ground_truth": "ato",
+      "predicted_ato": false,
+      "category": "fn",
+      "focal_payment_detected": false,
+      "alerts": []
+    },
+    {
+      "case_id": "2955f567-ed88-576d-beaf-26dc519c00b4",
+      "template_id": "S02",
+      "ground_truth": "ato",
+      "predicted_ato": false,
+      "category": "fn",
+      "focal_payment_detected": false,
+      "alerts": []
+    },
+    {
+      "case_id": "252aff71-422e-51b1-95b6-8a4c3f350861",
+      "template_id": "S02",
+      "ground_truth": "ato",
+      "predicted_ato": false,
+      "category": "fn",
+      "focal_payment_detected": false,
+      "alerts": []
+    },
+    {
+      "case_id": "6ef816fe-d1c5-5d1f-a491-69918506194c",
+      "template_id": "S02",
+      "ground_truth": "ato",
+      "predicted_ato": false,
+      "category": "fn",
+      "focal_payment_detected": false,
+      "alerts": []
+    },
+    {
+      "case_id": "d83abcc9-4008-57f3-8544-657910e3e12d",
+      "template_id": "S02",
+      "ground_truth": "ato",
+      "predicted_ato": false,
+      "category": "fn",
+      "focal_payment_detected": false,
+      "alerts": []
+    },
+    {
+      "case_id": "da0c7717-6088-5aa5-a424-67df0e6364f5",
+      "template_id": "S02",
+      "ground_truth": "ato",
+      "predicted_ato": false,
+      "category": "fn",
+      "focal_payment_detected": false,
+      "alerts": []
+    },
+    {
+      "case_id": "59376904-f373-5b7d-b740-e025cc9324bf",
+      "template_id": "S02",
+      "ground_truth": "ato",
+      "predicted_ato": false,
+      "category": "fn",
+      "focal_payment_detected": false,
+      "alerts": []
+    },
+    {
+      "case_id": "7df57600-3bd5-5709-ae79-54bcd4a9afd8",
+      "template_id": "S02",
+      "ground_truth": "ato",
+      "predicted_ato": false,
+      "category": "fn",
+      "focal_payment_detected": false,
+      "alerts": []
+    },
+    {
+      "case_id": "c0a823dc-6a35-5e7a-92d0-c60712aaaf5f",
+      "template_id": "S03",
+      "ground_truth": "ato",
+      "predicted_ato": true,
+      "category": "tp",
+      "focal_payment_detected": true,
+      "alerts": [
+        {
+          "account_id": "73fc6722-c800-5daf-875a-5b2f004fd18e",
+          "payment_id": "daa22e49-22bc-5bf0-a0fe-d96ae322158b",
+          "trigger_event_id": "888c40b7-37e4-5424-a08a-159e265e4d57",
+          "trigger_state": "initiated",
+          "detected_at": "2026-12-02T16:48:02Z",
+          "score": 75,
+          "hits": [
+            {
+              "rule_id": "R02",
+              "points": 30,
+              "evidence_ids": [
+                "f640d85a-e625-501a-b30a-a7847cb29fb0"
+              ],
+              "explanation": "Unverified device in payment session"
+            },
+            {
+              "rule_id": "R03",
+              "points": 25,
+              "evidence_ids": [
+                "374bccb3-b791-53c5-8879-3ac0c86e6c20"
+              ],
+              "explanation": "Recent beneficiary addition"
+            },
+            {
+              "rule_id": "R04",
+              "points": 20,
+              "evidence_ids": [
+                "888c40b7-37e4-5424-a08a-159e265e4d57"
+              ],
+              "explanation": "Payment exceeds synthetic baseline amount"
+            }
+          ],
+          "ruleset_version": "B0-v0.1"
+        }
+      ]
+    },
+    {
+      "case_id": "95185e9f-98e4-5536-8eb6-f867db07d469",
+      "template_id": "S03",
+      "ground_truth": "ato",
+      "predicted_ato": true,
+      "category": "tp",
+      "focal_payment_detected": true,
+      "alerts": [
+        {
+          "account_id": "9f1fc3b4-d971-57ed-9b83-1e718da42434",
+          "payment_id": "e2eb1f87-354d-5f37-a87c-19b2f43654fd",
+          "trigger_event_id": "7497d4ca-138c-52b7-9cf6-3a845bf7b982",
+          "trigger_state": "initiated",
+          "detected_at": "2026-12-02T16:49:05Z",
+          "score": 100,
+          "hits": [
+            {
+              "rule_id": "R01",
+              "points": 30,
+              "evidence_ids": [
+                "3327d932-b90e-567b-978a-0e13a063fb5a",
+                "ec143de7-361a-5365-87a2-2545c01a59e9",
+                "5697f949-6506-5618-80aa-2612f453964f"
+              ],
+              "explanation": "Repeated unsuccessful authentication"
+            },
+            {
+              "rule_id": "R02",
+              "points": 30,
+              "evidence_ids": [
+                "bc4e43ab-37fb-52b9-a4d0-22609fe008ae"
+              ],
+              "explanation": "Unverified device in payment session"
+            },
+            {
+              "rule_id": "R03",
+              "points": 25,
+              "evidence_ids": [
+                "e5c8f098-92cf-53c7-b63f-8e932a02a384"
+              ],
+              "explanation": "Recent beneficiary addition"
+            },
+            {
+              "rule_id": "R04",
+              "points": 20,
+              "evidence_ids": [
+                "7497d4ca-138c-52b7-9cf6-3a845bf7b982"
+              ],
+              "explanation": "Payment exceeds synthetic baseline amount"
+            }
+          ],
+          "ruleset_version": "B0-v0.1"
+        }
+      ]
+    },
+    {
+      "case_id": "9c418dac-ab89-57c3-81e5-5dfee952155f",
+      "template_id": "S03",
+      "ground_truth": "ato",
+      "predicted_ato": true,
+      "category": "tp",
+      "focal_payment_detected": true,
+      "alerts": [
+        {
+          "account_id": "7277b38b-5169-56ff-a4a7-668755e4e768",
+          "payment_id": "89215996-0f47-5094-aa50-44b1f000dd76",
+          "trigger_event_id": "15f71c7a-dac4-54e3-9c10-d628202241d9",
+          "trigger_state": "initiated",
+          "detected_at": "2026-12-02T16:50:03Z",
+          "score": 100,
+          "hits": [
+            {
+              "rule_id": "R01",
+              "points": 30,
+              "evidence_ids": [
+                "2c2850fb-1b9f-5d3d-9104-a56d363d0b0d",
+                "4561d80e-61fa-5e45-b4f5-00a08a489e01",
+                "dc077a1e-055d-5a33-8598-be27f93e16d2"
+              ],
+              "explanation": "Repeated unsuccessful authentication"
+            },
+            {
+              "rule_id": "R02",
+              "points": 30,
+              "evidence_ids": [
+                "a0ceaa5c-f29d-51ac-9613-83208e0534ee"
+              ],
+              "explanation": "Unverified device in payment session"
+            },
+            {
+              "rule_id": "R03",
+              "points": 25,
+              "evidence_ids": [
+                "fc74c89e-a486-5747-a872-47a2cf5e2c7d"
+              ],
+              "explanation": "Recent beneficiary addition"
+            },
+            {
+              "rule_id": "R04",
+              "points": 20,
+              "evidence_ids": [
+                "15f71c7a-dac4-54e3-9c10-d628202241d9"
+              ],
+              "explanation": "Payment exceeds synthetic baseline amount"
+            }
+          ],
+          "ruleset_version": "B0-v0.1"
+        }
+      ]
+    },
+    {
+      "case_id": "d3d12246-b944-5c43-a239-3b393b6aa800",
+      "template_id": "S03",
+      "ground_truth": "ato",
+      "predicted_ato": true,
+      "category": "tp",
+      "focal_payment_detected": true,
+      "alerts": [
+        {
+          "account_id": "c62c5299-56f8-5a6c-a755-46a86d56abe3",
+          "payment_id": "f52594d7-3ed6-5804-bc36-b8685ef94764",
+          "trigger_event_id": "10a27305-c6c2-56ed-8678-d7956f835946",
+          "trigger_state": "initiated",
+          "detected_at": "2026-12-02T16:51:03Z",
+          "score": 100,
+          "hits": [
+            {
+              "rule_id": "R01",
+              "points": 30,
+              "evidence_ids": [
+                "194de9c2-09dd-5dca-b732-2105486d561d",
+                "6c54048b-305e-5dd4-a3ad-aa29c56e273c",
+                "961d112f-3176-5a47-8b9b-6d9544f71b8e"
+              ],
+              "explanation": "Repeated unsuccessful authentication"
+            },
+            {
+              "rule_id": "R02",
+              "points": 30,
+              "evidence_ids": [
+                "6858ca05-0751-5563-8d1b-132e830bdd3c"
+              ],
+              "explanation": "Unverified device in payment session"
+            },
+            {
+              "rule_id": "R03",
+              "points": 25,
+              "evidence_ids": [
+                "c47eda18-5163-5b25-bc14-1660b9a587a2"
+              ],
+              "explanation": "Recent beneficiary addition"
+            },
+            {
+              "rule_id": "R04",
+              "points": 20,
+              "evidence_ids": [
+                "10a27305-c6c2-56ed-8678-d7956f835946"
+              ],
+              "explanation": "Payment exceeds synthetic baseline amount"
+            }
+          ],
+          "ruleset_version": "B0-v0.1"
+        }
+      ]
+    },
+    {
+      "case_id": "9366a9f1-7767-51c3-8852-050ecd32cab6",
+      "template_id": "S03",
+      "ground_truth": "ato",
+      "predicted_ato": true,
+      "category": "tp",
+      "focal_payment_detected": true,
+      "alerts": [
+        {
+          "account_id": "f599b659-c7b9-545a-9f53-bc12059f09b5",
+          "payment_id": "9e5d7fe1-626b-56c4-849c-a7299322073e",
+          "trigger_event_id": "03267434-fc64-5fc3-89d1-af333f3184cb",
+          "trigger_state": "initiated",
+          "detected_at": "2026-12-02T16:52:05Z",
+          "score": 100,
+          "hits": [
+            {
+              "rule_id": "R01",
+              "points": 30,
+              "evidence_ids": [
+                "f7947c68-34e0-596f-ac09-30145f06a703",
+                "e19ac01d-081d-5d3f-8682-581fd9676d0c",
+                "6d33763f-afd5-56e5-8a30-0a3889760c9d"
+              ],
+              "explanation": "Repeated unsuccessful authentication"
+            },
+            {
+              "rule_id": "R02",
+              "points": 30,
+              "evidence_ids": [
+                "f81db8de-6aca-56c3-ac0c-9febceeb88d6"
+              ],
+              "explanation": "Unverified device in payment session"
+            },
+            {
+              "rule_id": "R03",
+              "points": 25,
+              "evidence_ids": [
+                "5b1f3310-ab39-5001-8516-2ba207626474"
+              ],
+              "explanation": "Recent beneficiary addition"
+            },
+            {
+              "rule_id": "R04",
+              "points": 20,
+              "evidence_ids": [
+                "03267434-fc64-5fc3-89d1-af333f3184cb"
+              ],
+              "explanation": "Payment exceeds synthetic baseline amount"
+            }
+          ],
+          "ruleset_version": "B0-v0.1"
+        }
+      ]
+    },
+    {
+      "case_id": "17f72f37-1edc-503e-9b43-21b38afcb274",
+      "template_id": "S03",
+      "ground_truth": "ato",
+      "predicted_ato": true,
+      "category": "tp",
+      "focal_payment_detected": true,
+      "alerts": [
+        {
+          "account_id": "fd3c07d8-ac3e-503d-a1c4-8748efd21097",
+          "payment_id": "2fa06c04-142d-5b52-a482-d1141c44b281",
+          "trigger_event_id": "c5736d34-b581-5252-b9d2-e13440c2a462",
+          "trigger_state": "initiated",
+          "detected_at": "2026-12-02T16:53:04Z",
+          "score": 100,
+          "hits": [
+            {
+              "rule_id": "R01",
+              "points": 30,
+              "evidence_ids": [
+                "47e0f8cf-fd8f-5c69-8b14-9aef30a01a88",
+                "67616257-8322-5b45-88dd-227eac4aa3ec",
+                "24622db2-b8d6-50ba-a002-5f364d534b72"
+              ],
+              "explanation": "Repeated unsuccessful authentication"
+            },
+            {
+              "rule_id": "R02",
+              "points": 30,
+              "evidence_ids": [
+                "b431284b-2cce-5b86-b364-49a98945a392"
+              ],
+              "explanation": "Unverified device in payment session"
+            },
+            {
+              "rule_id": "R03",
+              "points": 25,
+              "evidence_ids": [
+                "f06c6e52-ffe2-5f3b-aad4-e4f5fb6f1f5d"
+              ],
+              "explanation": "Recent beneficiary addition"
+            },
+            {
+              "rule_id": "R04",
+              "points": 20,
+              "evidence_ids": [
+                "c5736d34-b581-5252-b9d2-e13440c2a462"
+              ],
+              "explanation": "Payment exceeds synthetic baseline amount"
+            }
+          ],
+          "ruleset_version": "B0-v0.1"
+        }
+      ]
+    },
+    {
+      "case_id": "f0a4525b-e0ac-5b9d-aa0d-24ec03168cf3",
+      "template_id": "S03",
+      "ground_truth": "ato",
+      "predicted_ato": false,
+      "category": "fn",
+      "focal_payment_detected": false,
+      "alerts": []
+    },
+    {
+      "case_id": "f26bc4a0-0b33-5a57-ac7f-78c980090f6f",
+      "template_id": "S03",
+      "ground_truth": "ato",
+      "predicted_ato": true,
+      "category": "tp",
+      "focal_payment_detected": true,
+      "alerts": [
+        {
+          "account_id": "b8c411ae-4bdc-53c1-84e2-195ea5b31f8d",
+          "payment_id": "f11b5004-08cf-5710-9247-a5b51c40b2ba",
+          "trigger_event_id": "f272f0ca-9869-5f91-b950-edcc629c0762",
+          "trigger_state": "initiated",
+          "detected_at": "2026-12-02T16:55:03Z",
+          "score": 100,
+          "hits": [
+            {
+              "rule_id": "R01",
+              "points": 30,
+              "evidence_ids": [
+                "1cbfe5de-6953-5f01-8e85-1af205c2f0cf",
+                "5673b713-6326-5068-a4ed-e1e468a3f30b",
+                "f5ff4d13-6711-5dc1-8082-1265e3572501"
+              ],
+              "explanation": "Repeated unsuccessful authentication"
+            },
+            {
+              "rule_id": "R02",
+              "points": 30,
+              "evidence_ids": [
+                "660d8dfa-f6cf-5e7b-af9d-321c4076857e"
+              ],
+              "explanation": "Unverified device in payment session"
+            },
+            {
+              "rule_id": "R03",
+              "points": 25,
+              "evidence_ids": [
+                "02c03285-0ae7-514d-9b68-0d32e7bdef94"
+              ],
+              "explanation": "Recent beneficiary addition"
+            },
+            {
+              "rule_id": "R04",
+              "points": 20,
+              "evidence_ids": [
+                "f272f0ca-9869-5f91-b950-edcc629c0762"
+              ],
+              "explanation": "Payment exceeds synthetic baseline amount"
+            }
+          ],
+          "ruleset_version": "B0-v0.1"
+        }
+      ]
+    },
+    {
+      "case_id": "d97c661b-7d4a-5a86-9639-da17baeb78d9",
+      "template_id": "S03",
+      "ground_truth": "ato",
+      "predicted_ato": true,
+      "category": "tp",
+      "focal_payment_detected": true,
+      "alerts": [
+        {
+          "account_id": "69c8cf3b-0e44-5dd2-9e4d-df10c5fb1448",
+          "payment_id": "dd9e2245-2c4b-5935-85bf-44889b652e60",
+          "trigger_event_id": "b77a1f7f-9558-5df4-8a2b-d7a02921a25b",
+          "trigger_state": "initiated",
+          "detected_at": "2026-12-02T16:56:00Z",
+          "score": 100,
+          "hits": [
+            {
+              "rule_id": "R01",
+              "points": 30,
+              "evidence_ids": [
+                "76a145d5-c0fe-54b7-8ae0-0c0df3d7426e",
+                "2b47eabc-913b-5b57-8c9b-6ebd003e3ea1",
+                "9f511553-015e-5ecc-a34f-6b8964f10c70"
+              ],
+              "explanation": "Repeated unsuccessful authentication"
+            },
+            {
+              "rule_id": "R02",
+              "points": 30,
+              "evidence_ids": [
+                "01491cf9-8cd1-5b6e-a094-807fa8b5ab22"
+              ],
+              "explanation": "Unverified device in payment session"
+            },
+            {
+              "rule_id": "R03",
+              "points": 25,
+              "evidence_ids": [
+                "23a98078-5415-5ddb-9729-586ac2485d43"
+              ],
+              "explanation": "Recent beneficiary addition"
+            },
+            {
+              "rule_id": "R04",
+              "points": 20,
+              "evidence_ids": [
+                "b77a1f7f-9558-5df4-8a2b-d7a02921a25b"
+              ],
+              "explanation": "Payment exceeds synthetic baseline amount"
+            }
+          ],
+          "ruleset_version": "B0-v0.1"
+        }
+      ]
+    },
+    {
+      "case_id": "053b577f-4c98-5ab7-84d0-8a6b3e3eac3f",
+      "template_id": "S03",
+      "ground_truth": "ato",
+      "predicted_ato": true,
+      "category": "tp",
+      "focal_payment_detected": true,
+      "alerts": [
+        {
+          "account_id": "4b9e8172-810a-5072-be5d-12b5b0b90602",
+          "payment_id": "a5120ea5-5bb6-5795-9ad9-c9d23e4a3dc9",
+          "trigger_event_id": "4fdfc611-89a0-583a-b91f-5fa27c839732",
+          "trigger_state": "initiated",
+          "detected_at": "2026-12-02T16:57:02Z",
+          "score": 100,
+          "hits": [
+            {
+              "rule_id": "R01",
+              "points": 30,
+              "evidence_ids": [
+                "77337a2b-021f-5b4b-8992-cda4697014c5",
+                "a1a5a7a6-acd4-59de-b5ca-a6eaa1d47b2c",
+                "41df428a-ef8f-5ca2-900f-1af77003b1bf",
+                "5596bdee-a735-59f7-a372-a618c43dc7c2"
+              ],
+              "explanation": "Repeated unsuccessful authentication"
+            },
+            {
+              "rule_id": "R02",
+              "points": 30,
+              "evidence_ids": [
+                "f9508286-07e6-5ec0-a126-8fd2fb2a1148"
+              ],
+              "explanation": "Unverified device in payment session"
+            },
+            {
+              "rule_id": "R03",
+              "points": 25,
+              "evidence_ids": [
+                "9ccd6023-42c9-5c40-8fdb-daa8a35f8938"
+              ],
+              "explanation": "Recent beneficiary addition"
+            },
+            {
+              "rule_id": "R04",
+              "points": 20,
+              "evidence_ids": [
+                "4fdfc611-89a0-583a-b91f-5fa27c839732"
+              ],
+              "explanation": "Payment exceeds synthetic baseline amount"
+            }
+          ],
+          "ruleset_version": "B0-v0.1"
+        }
+      ]
+    },
+    {
+      "case_id": "ef267ca7-9cb6-5ced-b99b-a62083f56c11",
+      "template_id": "S03",
+      "ground_truth": "ato",
+      "predicted_ato": true,
+      "category": "tp",
+      "focal_payment_detected": true,
+      "alerts": [
+        {
+          "account_id": "1bbc3b62-b3d4-59c7-86a7-b6a0ffb11c98",
+          "payment_id": "1136c227-c167-5530-a6f8-7f07e2936472",
+          "trigger_event_id": "8b53fbab-063a-5c68-b938-05860d367f84",
+          "trigger_state": "initiated",
+          "detected_at": "2026-12-02T16:58:03Z",
+          "score": 75,
+          "hits": [
+            {
+              "rule_id": "R02",
+              "points": 30,
+              "evidence_ids": [
+                "001430ea-d9b3-5585-973a-1e43b8b13ddc"
+              ],
+              "explanation": "Unverified device in payment session"
+            },
+            {
+              "rule_id": "R03",
+              "points": 25,
+              "evidence_ids": [
+                "956ad4dd-c84c-5af2-a930-a4c002a0ab80"
+              ],
+              "explanation": "Recent beneficiary addition"
+            },
+            {
+              "rule_id": "R04",
+              "points": 20,
+              "evidence_ids": [
+                "8b53fbab-063a-5c68-b938-05860d367f84"
+              ],
+              "explanation": "Payment exceeds synthetic baseline amount"
+            }
+          ],
+          "ruleset_version": "B0-v0.1"
+        }
+      ]
+    },
+    {
+      "case_id": "0b8d358c-1116-5d1c-b131-2e054525029a",
+      "template_id": "S03",
+      "ground_truth": "ato",
+      "predicted_ato": false,
+      "category": "fn",
+      "focal_payment_detected": false,
+      "alerts": []
+    },
+    {
+      "case_id": "b58f6808-3efc-5f40-9f64-80fa019bee7c",
+      "template_id": "S03",
+      "ground_truth": "ato",
+      "predicted_ato": true,
+      "category": "tp",
+      "focal_payment_detected": true,
+      "alerts": [
+        {
+          "account_id": "f66cfa01-2c68-5b19-b778-98a061033ce2",
+          "payment_id": "7d119b1c-4e87-5f77-8678-9d5d6a1002e6",
+          "trigger_event_id": "d9ff4cf1-f30b-543a-8ba8-6daaf5bd0bfa",
+          "trigger_state": "initiated",
+          "detected_at": "2026-12-02T17:00:03Z",
+          "score": 85,
+          "hits": [
+            {
+              "rule_id": "R01",
+              "points": 30,
+              "evidence_ids": [
+                "daae93e1-b905-5663-a54e-0d3474713e9a",
+                "c2a32d56-e4aa-5749-ad8f-b50152f93146",
+                "1588be8a-f9d9-54e6-82fc-282127b2ce2b",
+                "c571a94e-34c0-5e04-9b2b-fdc559258d85"
+              ],
+              "explanation": "Repeated unsuccessful authentication"
+            },
+            {
+              "rule_id": "R02",
+              "points": 30,
+              "evidence_ids": [
+                "c0fc3f01-1b03-5341-8f84-e2226d11366f"
+              ],
+              "explanation": "Unverified device in payment session"
+            },
+            {
+              "rule_id": "R03",
+              "points": 25,
+              "evidence_ids": [
+                "e0de1838-4a27-5a4b-b390-7b646816593c"
+              ],
+              "explanation": "Recent beneficiary addition"
+            }
+          ],
+          "ruleset_version": "B0-v0.1"
+        }
+      ]
+    },
+    {
+      "case_id": "a0887785-5099-56fe-aaa4-a4438ab5d163",
+      "template_id": "S03",
+      "ground_truth": "ato",
+      "predicted_ato": true,
+      "category": "tp",
+      "focal_payment_detected": true,
+      "alerts": [
+        {
+          "account_id": "afaaaf2f-1f03-5dfd-9faf-6eade47d97c8",
+          "payment_id": "92f8e756-69a8-5533-9318-b2986aa60cc3",
+          "trigger_event_id": "22f64dfb-717a-581c-9f68-eab82bc6f82c",
+          "trigger_state": "initiated",
+          "detected_at": "2026-12-02T17:01:00Z",
+          "score": 100,
+          "hits": [
+            {
+              "rule_id": "R01",
+              "points": 30,
+              "evidence_ids": [
+                "eb1a12b6-1122-578e-9f13-07953b917b5c",
+                "2be75b55-17cb-5666-9638-44cc3f0108d6",
+                "99194bb0-a95c-595a-bfbd-93fbf4419fe7"
+              ],
+              "explanation": "Repeated unsuccessful authentication"
+            },
+            {
+              "rule_id": "R02",
+              "points": 30,
+              "evidence_ids": [
+                "aaed42d8-2815-533b-b18e-1c303835a22d"
+              ],
+              "explanation": "Unverified device in payment session"
+            },
+            {
+              "rule_id": "R03",
+              "points": 25,
+              "evidence_ids": [
+                "2610e979-648b-5792-8682-07b12b0653f9"
+              ],
+              "explanation": "Recent beneficiary addition"
+            },
+            {
+              "rule_id": "R04",
+              "points": 20,
+              "evidence_ids": [
+                "22f64dfb-717a-581c-9f68-eab82bc6f82c"
+              ],
+              "explanation": "Payment exceeds synthetic baseline amount"
+            }
+          ],
+          "ruleset_version": "B0-v0.1"
+        }
+      ]
+    },
+    {
+      "case_id": "36e04f98-e3e1-5ae6-98e0-b6c8e2e0f358",
+      "template_id": "S03",
+      "ground_truth": "ato",
+      "predicted_ato": true,
+      "category": "tp",
+      "focal_payment_detected": true,
+      "alerts": [
+        {
+          "account_id": "db17fc75-8987-58a9-a4ed-94192c33447a",
+          "payment_id": "a874d47e-a822-57f0-aa00-7bbb4fb48d90",
+          "trigger_event_id": "e15c3784-1b53-5abf-9dbf-be104d9cba25",
+          "trigger_state": "initiated",
+          "detected_at": "2026-12-02T17:02:04Z",
+          "score": 100,
+          "hits": [
+            {
+              "rule_id": "R01",
+              "points": 30,
+              "evidence_ids": [
+                "ff9d6af7-6687-50c2-b713-10c4a44d002a",
+                "e1f5bc0e-8e5a-5a10-8748-6c3421b2333a",
+                "2a86a409-e5c0-518a-ae09-21062d5e26df",
+                "ff441cf9-45bb-5af0-a3b9-f642544c6543"
+              ],
+              "explanation": "Repeated unsuccessful authentication"
+            },
+            {
+              "rule_id": "R02",
+              "points": 30,
+              "evidence_ids": [
+                "9c49deb6-28df-5533-853b-dd6b49f3ec18"
+              ],
+              "explanation": "Unverified device in payment session"
+            },
+            {
+              "rule_id": "R03",
+              "points": 25,
+              "evidence_ids": [
+                "cb8a6796-b07f-509f-b04a-eaf20a6cd8a5"
+              ],
+              "explanation": "Recent beneficiary addition"
+            },
+            {
+              "rule_id": "R04",
+              "points": 20,
+              "evidence_ids": [
+                "e15c3784-1b53-5abf-9dbf-be104d9cba25"
+              ],
+              "explanation": "Payment exceeds synthetic baseline amount"
+            }
+          ],
+          "ruleset_version": "B0-v0.1"
+        }
+      ]
+    },
+    {
+      "case_id": "de9e8602-8cef-585d-bf1c-994433661e53",
+      "template_id": "S03",
+      "ground_truth": "ato",
+      "predicted_ato": false,
+      "category": "fn",
+      "focal_payment_detected": false,
+      "alerts": []
+    },
+    {
+      "case_id": "62f372e1-4fea-5e58-85e9-7766cd2679e6",
+      "template_id": "S03",
+      "ground_truth": "ato",
+      "predicted_ato": true,
+      "category": "tp",
+      "focal_payment_detected": true,
+      "alerts": [
+        {
+          "account_id": "cb9ec396-53c5-5af9-b48d-5a8af8aa8e88",
+          "payment_id": "28ee62bf-3521-51c6-b850-5268370694d0",
+          "trigger_event_id": "a2d7aa78-213e-5a73-945f-a3d8b45845ca",
+          "trigger_state": "initiated",
+          "detected_at": "2026-12-02T17:04:01Z",
+          "score": 85,
+          "hits": [
+            {
+              "rule_id": "R01",
+              "points": 30,
+              "evidence_ids": [
+                "0764fa52-002a-5f8f-b3cf-1fb033c21ab2",
+                "c5d56219-7228-511f-88c0-edcf125e6c36",
+                "16f8c5fc-7d43-520d-a750-b1d642d218bb",
+                "d29a2070-902a-5546-a2e0-3d38631dadfb"
+              ],
+              "explanation": "Repeated unsuccessful authentication"
+            },
+            {
+              "rule_id": "R02",
+              "points": 30,
+              "evidence_ids": [
+                "b25af639-2851-5503-8738-550dbf440f40"
+              ],
+              "explanation": "Unverified device in payment session"
+            },
+            {
+              "rule_id": "R03",
+              "points": 25,
+              "evidence_ids": [
+                "0c711539-c815-5997-b003-d6b86bd275ae"
+              ],
+              "explanation": "Recent beneficiary addition"
+            }
+          ],
+          "ruleset_version": "B0-v0.1"
+        }
+      ]
+    },
+    {
+      "case_id": "d011e6cf-3620-5442-9525-50caf35a1748",
+      "template_id": "S03",
+      "ground_truth": "ato",
+      "predicted_ato": true,
+      "category": "tp",
+      "focal_payment_detected": true,
+      "alerts": [
+        {
+          "account_id": "770ca928-f14f-5a83-a190-75d6da121b02",
+          "payment_id": "126d6c7c-7d56-558c-8788-dd91ee03637a",
+          "trigger_event_id": "700345fd-a6c5-53bf-803a-f3c81807ec0c",
+          "trigger_state": "initiated",
+          "detected_at": "2026-12-02T17:05:04Z",
+          "score": 85,
+          "hits": [
+            {
+              "rule_id": "R01",
+              "points": 30,
+              "evidence_ids": [
+                "cf986acf-80d6-5216-964f-a783a9351dbd",
+                "f638a6c0-98a6-5ade-ae6c-cbfa1e47332e",
+                "1df54d17-07a7-5f17-84f3-58298762df53",
+                "926afa5f-e29a-54ea-bb6b-678a5cdc4b22"
+              ],
+              "explanation": "Repeated unsuccessful authentication"
+            },
+            {
+              "rule_id": "R02",
+              "points": 30,
+              "evidence_ids": [
+                "a6eb9dc6-848c-5707-82e1-630b4a5d959d"
+              ],
+              "explanation": "Unverified device in payment session"
+            },
+            {
+              "rule_id": "R03",
+              "points": 25,
+              "evidence_ids": [
+                "3a2c4450-14c1-534f-b78e-ce930c0d42d6"
+              ],
+              "explanation": "Recent beneficiary addition"
+            }
+          ],
+          "ruleset_version": "B0-v0.1"
+        }
+      ]
+    },
+    {
+      "case_id": "62b4cc66-81bc-5e6d-99de-498b6d2edd84",
+      "template_id": "S03",
+      "ground_truth": "ato",
+      "predicted_ato": true,
+      "category": "tp",
+      "focal_payment_detected": true,
+      "alerts": [
+        {
+          "account_id": "1aecee29-5075-5e2d-891a-01416c3141ca",
+          "payment_id": "2e4ec338-df5d-58a8-8a2a-72a9a1593a62",
+          "trigger_event_id": "282ca378-1149-5894-9d25-8bcf94544d46",
+          "trigger_state": "initiated",
+          "detected_at": "2026-12-02T17:06:03Z",
+          "score": 75,
+          "hits": [
+            {
+              "rule_id": "R02",
+              "points": 30,
+              "evidence_ids": [
+                "db9e3d73-46a7-5c80-827e-e90aef11b0ca"
+              ],
+              "explanation": "Unverified device in payment session"
+            },
+            {
+              "rule_id": "R03",
+              "points": 25,
+              "evidence_ids": [
+                "7146eeee-be55-5dfc-901d-f4fd787b0dee"
+              ],
+              "explanation": "Recent beneficiary addition"
+            },
+            {
+              "rule_id": "R04",
+              "points": 20,
+              "evidence_ids": [
+                "282ca378-1149-5894-9d25-8bcf94544d46"
+              ],
+              "explanation": "Payment exceeds synthetic baseline amount"
+            }
+          ],
+          "ruleset_version": "B0-v0.1"
+        }
+      ]
+    },
+    {
+      "case_id": "95c46f66-bb3a-52b6-82f2-255138bc0a2e",
+      "template_id": "S03",
+      "ground_truth": "ato",
+      "predicted_ato": true,
+      "category": "tp",
+      "focal_payment_detected": true,
+      "alerts": [
+        {
+          "account_id": "729341cf-5192-55c3-bfd8-6b02d5802164",
+          "payment_id": "1d3a2f06-bda9-539d-aff8-548dcabc416d",
+          "trigger_event_id": "2e4496b8-1869-50e8-ad84-77544816b134",
+          "trigger_state": "initiated",
+          "detected_at": "2026-12-02T17:07:03Z",
+          "score": 100,
+          "hits": [
+            {
+              "rule_id": "R01",
+              "points": 30,
+              "evidence_ids": [
+                "af8e84a4-70c7-5530-8a76-f3f63be3a31f",
+                "9acb66ad-a871-5b9e-9916-6f7c34e928c5",
+                "bbfe3bed-57d5-5b9d-9cbc-796976143c93"
+              ],
+              "explanation": "Repeated unsuccessful authentication"
+            },
+            {
+              "rule_id": "R02",
+              "points": 30,
+              "evidence_ids": [
+                "f2ed4f03-7bb8-5ac6-8efe-47b20f3feaec"
+              ],
+              "explanation": "Unverified device in payment session"
+            },
+            {
+              "rule_id": "R03",
+              "points": 25,
+              "evidence_ids": [
+                "2ec962db-31c4-5d3c-80ad-ef63dc52b3bb"
+              ],
+              "explanation": "Recent beneficiary addition"
+            },
+            {
+              "rule_id": "R04",
+              "points": 20,
+              "evidence_ids": [
+                "2e4496b8-1869-50e8-ad84-77544816b134"
+              ],
+              "explanation": "Payment exceeds synthetic baseline amount"
+            }
+          ],
+          "ruleset_version": "B0-v0.1"
+        }
+      ]
+    },
+    {
+      "case_id": "4d450504-e4d7-503e-85ac-059be5efcb31",
+      "template_id": "S04",
+      "ground_truth": "benign",
+      "predicted_ato": false,
+      "category": "tn",
+      "focal_payment_detected": false,
+      "alerts": []
+    },
+    {
+      "case_id": "2d5450e9-ec0f-57c1-a5c3-c82fab25bf1c",
+      "template_id": "S04",
+      "ground_truth": "benign",
+      "predicted_ato": false,
+      "category": "tn",
+      "focal_payment_detected": false,
+      "alerts": []
+    },
+    {
+      "case_id": "c0623ff4-51db-5028-b5cd-4608d0dfb36b",
+      "template_id": "S04",
+      "ground_truth": "benign",
+      "predicted_ato": false,
+      "category": "tn",
+      "focal_payment_detected": false,
+      "alerts": []
+    },
+    {
+      "case_id": "2176eebc-6d2b-5742-8ae3-054f3f29a853",
+      "template_id": "S04",
+      "ground_truth": "benign",
+      "predicted_ato": false,
+      "category": "tn",
+      "focal_payment_detected": false,
+      "alerts": []
+    },
+    {
+      "case_id": "4cc8e43e-7555-5431-9f8b-5ce10687ee8e",
+      "template_id": "S04",
+      "ground_truth": "benign",
+      "predicted_ato": false,
+      "category": "tn",
+      "focal_payment_detected": false,
+      "alerts": []
+    },
+    {
+      "case_id": "bef79886-abb5-5c3b-957f-f44b74b1f40f",
+      "template_id": "S04",
+      "ground_truth": "benign",
+      "predicted_ato": false,
+      "category": "tn",
+      "focal_payment_detected": false,
+      "alerts": []
+    },
+    {
+      "case_id": "954315eb-af2e-5865-926d-6ef745e4ce9d",
+      "template_id": "S04",
+      "ground_truth": "benign",
+      "predicted_ato": false,
+      "category": "tn",
+      "focal_payment_detected": false,
+      "alerts": []
+    },
+    {
+      "case_id": "391f65d0-b81c-560c-becb-2673be55740b",
+      "template_id": "S04",
+      "ground_truth": "benign",
+      "predicted_ato": false,
+      "category": "tn",
+      "focal_payment_detected": false,
+      "alerts": []
+    },
+    {
+      "case_id": "63e5abad-4122-5bb8-a05b-a0bf2367708c",
+      "template_id": "S04",
+      "ground_truth": "benign",
+      "predicted_ato": false,
+      "category": "tn",
+      "focal_payment_detected": false,
+      "alerts": []
+    },
+    {
+      "case_id": "c4dae490-badb-5efa-8f76-866f94333e03",
+      "template_id": "S04",
+      "ground_truth": "benign",
+      "predicted_ato": false,
+      "category": "tn",
+      "focal_payment_detected": false,
+      "alerts": []
+    },
+    {
+      "case_id": "466ac98e-8e03-55fd-9bbb-1046ed5b7da9",
+      "template_id": "S04",
+      "ground_truth": "benign",
+      "predicted_ato": false,
+      "category": "tn",
+      "focal_payment_detected": false,
+      "alerts": []
+    },
+    {
+      "case_id": "6d51f855-be93-5959-972b-3743b020e67b",
+      "template_id": "S04",
+      "ground_truth": "benign",
+      "predicted_ato": false,
+      "category": "tn",
+      "focal_payment_detected": false,
+      "alerts": []
+    },
+    {
+      "case_id": "647d3040-5ce5-5557-a6c8-c87b2adbd40b",
+      "template_id": "S04",
+      "ground_truth": "benign",
+      "predicted_ato": false,
+      "category": "tn",
+      "focal_payment_detected": false,
+      "alerts": []
+    },
+    {
+      "case_id": "9564074e-48d7-53ac-9544-f05587c6ff15",
+      "template_id": "S04",
+      "ground_truth": "benign",
+      "predicted_ato": false,
+      "category": "tn",
+      "focal_payment_detected": false,
+      "alerts": []
+    },
+    {
+      "case_id": "65152a0c-69c7-536b-96ff-1683b7008788",
+      "template_id": "S04",
+      "ground_truth": "benign",
+      "predicted_ato": false,
+      "category": "tn",
+      "focal_payment_detected": false,
+      "alerts": []
+    },
+    {
+      "case_id": "f58fb3c6-7895-5078-b9da-7e7e03d62771",
+      "template_id": "S05",
+      "ground_truth": "benign",
+      "predicted_ato": false,
+      "category": "tn",
+      "focal_payment_detected": false,
+      "alerts": []
+    },
+    {
+      "case_id": "33715a45-3820-579b-8bb2-e6b9e3e8407a",
+      "template_id": "S05",
+      "ground_truth": "benign",
+      "predicted_ato": false,
+      "category": "tn",
+      "focal_payment_detected": false,
+      "alerts": []
+    },
+    {
+      "case_id": "0d515bec-4ede-5ab4-887a-821d402ee63f",
+      "template_id": "S05",
+      "ground_truth": "benign",
+      "predicted_ato": false,
+      "category": "tn",
+      "focal_payment_detected": false,
+      "alerts": []
+    },
+    {
+      "case_id": "d3fd001e-ffe7-58e1-97c8-9e8b962bef18",
+      "template_id": "S05",
+      "ground_truth": "benign",
+      "predicted_ato": false,
+      "category": "tn",
+      "focal_payment_detected": false,
+      "alerts": []
+    },
+    {
+      "case_id": "ac691012-870d-528e-a69b-41faee97e5c3",
+      "template_id": "S05",
+      "ground_truth": "benign",
+      "predicted_ato": false,
+      "category": "tn",
+      "focal_payment_detected": false,
+      "alerts": []
+    },
+    {
+      "case_id": "a1e9fc1d-45b5-5451-afa5-397b039cea77",
+      "template_id": "S05",
+      "ground_truth": "benign",
+      "predicted_ato": false,
+      "category": "tn",
+      "focal_payment_detected": false,
+      "alerts": []
+    },
+    {
+      "case_id": "8f22f1c7-35ac-52fa-9455-74ea38822fb4",
+      "template_id": "S05",
+      "ground_truth": "benign",
+      "predicted_ato": false,
+      "category": "tn",
+      "focal_payment_detected": false,
+      "alerts": []
+    },
+    {
+      "case_id": "9b0be5ed-019e-5648-b103-f47d2f057dfc",
+      "template_id": "S05",
+      "ground_truth": "benign",
+      "predicted_ato": false,
+      "category": "tn",
+      "focal_payment_detected": false,
+      "alerts": []
+    },
+    {
+      "case_id": "96e1f988-30ee-5759-80ff-e6d4b3a2294f",
+      "template_id": "S05",
+      "ground_truth": "benign",
+      "predicted_ato": false,
+      "category": "tn",
+      "focal_payment_detected": false,
+      "alerts": []
+    },
+    {
+      "case_id": "0fcef06c-8d8d-5d88-a1ef-fc6d8ad60569",
+      "template_id": "S05",
+      "ground_truth": "benign",
+      "predicted_ato": false,
+      "category": "tn",
+      "focal_payment_detected": false,
+      "alerts": []
+    },
+    {
+      "case_id": "7df8056e-6cfe-544e-acdd-4ae0ae27583b",
+      "template_id": "S05",
+      "ground_truth": "benign",
+      "predicted_ato": false,
+      "category": "tn",
+      "focal_payment_detected": false,
+      "alerts": []
+    },
+    {
+      "case_id": "522d95dc-2607-554b-8173-da98c4e52991",
+      "template_id": "S05",
+      "ground_truth": "benign",
+      "predicted_ato": false,
+      "category": "tn",
+      "focal_payment_detected": false,
+      "alerts": []
+    },
+    {
+      "case_id": "f21d67c7-e519-5207-a8c2-3aee2604d7e9",
+      "template_id": "S05",
+      "ground_truth": "benign",
+      "predicted_ato": false,
+      "category": "tn",
+      "focal_payment_detected": false,
+      "alerts": []
+    },
+    {
+      "case_id": "3ec9105d-600e-5831-8568-044f9a25d291",
+      "template_id": "S05",
+      "ground_truth": "benign",
+      "predicted_ato": false,
+      "category": "tn",
+      "focal_payment_detected": false,
+      "alerts": []
+    },
+    {
+      "case_id": "9821366a-398e-513e-aacb-c343b355f652",
+      "template_id": "S05",
+      "ground_truth": "benign",
+      "predicted_ato": false,
+      "category": "tn",
+      "focal_payment_detected": false,
+      "alerts": []
+    },
+    {
+      "case_id": "53b8db38-5cbf-5fb6-b511-c7edfecced3e",
+      "template_id": "S06",
+      "ground_truth": "ato",
+      "predicted_ato": true,
+      "category": "tp",
+      "focal_payment_detected": true,
+      "alerts": [
+        {
+          "account_id": "df4ed9de-05df-52a9-b7a6-b2178dc79080",
+          "payment_id": "45980b7b-8246-53e7-831d-e40cc67f4218",
+          "trigger_event_id": "635f257b-d229-5cac-a204-65706bf12a49",
+          "trigger_state": "initiated",
+          "detected_at": "2026-12-02T17:38:04Z",
+          "score": 75,
+          "hits": [
+            {
+              "rule_id": "R02",
+              "points": 30,
+              "evidence_ids": [
+                "5d087336-4a20-5a71-94af-71e7397b8e87"
+              ],
+              "explanation": "Unverified device in payment session"
+            },
+            {
+              "rule_id": "R03",
+              "points": 25,
+              "evidence_ids": [
+                "a19f07e1-701e-530c-aff7-fc23dcd396e1"
+              ],
+              "explanation": "Recent beneficiary addition"
+            },
+            {
+              "rule_id": "R04",
+              "points": 20,
+              "evidence_ids": [
+                "635f257b-d229-5cac-a204-65706bf12a49"
+              ],
+              "explanation": "Payment exceeds synthetic baseline amount"
+            }
+          ],
+          "ruleset_version": "B0-v0.1"
+        }
+      ]
+    },
+    {
+      "case_id": "bdddd222-6e55-5dab-8c15-9407f7f4aeb2",
+      "template_id": "S06",
+      "ground_truth": "ato",
+      "predicted_ato": false,
+      "category": "fn",
+      "focal_payment_detected": false,
+      "alerts": []
+    },
+    {
+      "case_id": "036efa6f-7f6e-5161-9325-c1b021b5f0e4",
+      "template_id": "S06",
+      "ground_truth": "ato",
+      "predicted_ato": true,
+      "category": "tp",
+      "focal_payment_detected": true,
+      "alerts": [
+        {
+          "account_id": "f45cad43-76bf-5e72-91fd-00c50134753d",
+          "payment_id": "a791eb53-f05c-53e5-8f25-01b324d88eda",
+          "trigger_event_id": "2502b922-ab0a-56a6-b610-1cf11bc5ff15",
+          "trigger_state": "initiated",
+          "detected_at": "2026-12-02T17:40:03Z",
+          "score": 75,
+          "hits": [
+            {
+              "rule_id": "R02",
+              "points": 30,
+              "evidence_ids": [
+                "c74d0ddd-9cd7-5fdf-84e7-aef4c764e224"
+              ],
+              "explanation": "Unverified device in payment session"
+            },
+            {
+              "rule_id": "R03",
+              "points": 25,
+              "evidence_ids": [
+                "8f8bb818-8389-52cc-a86d-2290589cbab4"
+              ],
+              "explanation": "Recent beneficiary addition"
+            },
+            {
+              "rule_id": "R04",
+              "points": 20,
+              "evidence_ids": [
+                "2502b922-ab0a-56a6-b610-1cf11bc5ff15"
+              ],
+              "explanation": "Payment exceeds synthetic baseline amount"
+            }
+          ],
+          "ruleset_version": "B0-v0.1"
+        }
+      ]
+    },
+    {
+      "case_id": "dad2b5dc-e45b-55f5-bb1d-3223079037ff",
+      "template_id": "S06",
+      "ground_truth": "ato",
+      "predicted_ato": true,
+      "category": "tp",
+      "focal_payment_detected": true,
+      "alerts": [
+        {
+          "account_id": "8d0d8cf7-0b2e-548d-8518-e86cc8b28f13",
+          "payment_id": "178d8865-56b3-5a1a-90aa-509c820c2c94",
+          "trigger_event_id": "53e8da78-0095-573d-8866-3cb5bc09d43f",
+          "trigger_state": "initiated",
+          "detected_at": "2026-12-02T17:41:05Z",
+          "score": 100,
+          "hits": [
+            {
+              "rule_id": "R01",
+              "points": 30,
+              "evidence_ids": [
+                "740a4d20-8076-5f44-8c6f-71c275c3161a",
+                "cd1718db-8091-5a5b-ac75-61fb20cf6eb5",
+                "f70c306a-4ad1-52a6-a6c6-218c609c9041",
+                "aa286591-b4ee-52ae-948c-269e2c03d016"
+              ],
+              "explanation": "Repeated unsuccessful authentication"
+            },
+            {
+              "rule_id": "R02",
+              "points": 30,
+              "evidence_ids": [
+                "0d4eb2ef-dda0-5a3d-b9f4-e424fea811c0"
+              ],
+              "explanation": "Unverified device in payment session"
+            },
+            {
+              "rule_id": "R03",
+              "points": 25,
+              "evidence_ids": [
+                "4d94dcf4-9ea9-5440-896a-e710bd4f0dc9"
+              ],
+              "explanation": "Recent beneficiary addition"
+            },
+            {
+              "rule_id": "R04",
+              "points": 20,
+              "evidence_ids": [
+                "53e8da78-0095-573d-8866-3cb5bc09d43f"
+              ],
+              "explanation": "Payment exceeds synthetic baseline amount"
+            }
+          ],
+          "ruleset_version": "B0-v0.1"
+        }
+      ]
+    },
+    {
+      "case_id": "77c147cf-e8a7-5a52-8aed-1be5b3ed6b8b",
+      "template_id": "S06",
+      "ground_truth": "ato",
+      "predicted_ato": false,
+      "category": "fn",
+      "focal_payment_detected": false,
+      "alerts": []
+    },
+    {
+      "case_id": "e3dee238-3064-5f9d-ab90-701292be6768",
+      "template_id": "S06",
+      "ground_truth": "benign",
+      "predicted_ato": false,
+      "category": "tn",
+      "focal_payment_detected": false,
+      "alerts": []
+    },
+    {
+      "case_id": "6882a4f5-bec6-5c4f-ae1d-fb2eaa7f6457",
+      "template_id": "S06",
+      "ground_truth": "benign",
+      "predicted_ato": false,
+      "category": "tn",
+      "focal_payment_detected": false,
+      "alerts": []
+    },
+    {
+      "case_id": "feaae0c2-980e-534e-a21d-97156214648f",
+      "template_id": "S06",
+      "ground_truth": "benign",
+      "predicted_ato": false,
+      "category": "tn",
+      "focal_payment_detected": false,
+      "alerts": []
+    },
+    {
+      "case_id": "44e8adf8-0f9d-5959-9459-e310e76efb9a",
+      "template_id": "S06",
+      "ground_truth": "benign",
+      "predicted_ato": false,
+      "category": "tn",
+      "focal_payment_detected": false,
+      "alerts": []
+    },
+    {
+      "case_id": "360dd9f2-c2b7-58bb-8da2-b15ded48cb9b",
+      "template_id": "S06",
+      "ground_truth": "benign",
+      "predicted_ato": false,
+      "category": "tn",
+      "focal_payment_detected": false,
+      "alerts": []
+    }
+  ],
+  "seed": 42,
+  "input": "synthetic_in_memory"
+}
